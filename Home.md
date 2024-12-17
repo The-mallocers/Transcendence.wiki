@@ -1,10 +1,26 @@
-# Bienvenue dans le wiki de Transcendence
+# Transcendence Wiki
 
-Ce projet est un serveur Django permettant de faire un Pong sur un navigateur. Voici comment le configurer et l'utiliser.
+## Navigation
+- [Page d'Accueil](Home.md)
+- [Installation](installation.md)
+- [Configuration](configuration.md)
+- [Démarrer le Serveur](demarrage.md)
+- [Tests](tests.md)
+- [FAQ](faq.md)
+- [Contribuer](contribuer.md)
+
+---
+
+# Page d'Accueil
+
+Bienvenue dans le wiki du projet Transcendence.
+
+Ici vous trouverez toute la documentation nécessaire pour comprendre et utiliser le projet.
 
 ## Table des matières
-- [Installation](Installation)
-- [Configuration](Configuration)
-- [Démarrage du serveur](Demarrage)
-- [Tests](Tests)
-- [FAQ](FAQ)
+- [Installation](installation.md)
+- [Configuration](configuration.md)
+- [Démarrer le Serveur](demarrage.md)
+- [Tests](tests.md)
+- [FAQ](faq.md)
+- [Contribuer](contribuer.md)
