@@ -5,7 +5,8 @@ Crée un fichier `.env` dans la racine du projet pour configurer les variables d
 
 Exemple de contenu pour le fichier `.env` :
 ```env
-DJANGO_SECRET_KEY=ta_clé_secrète
-DATABASE_URL=postgres://user:password@localhost/dbname
-DEBUG=True
+ENVIRONMENT='DEVELOPMENT'
+DJANGO_SECRET_KEY='your_secret_key'
+DJANGO_DEBUG='yes'
+DJANGO_TEMPLATE_DEBUG='yes'
 ```
