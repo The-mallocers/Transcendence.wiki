@@ -7,6 +7,6 @@ Exemple de contenu pour le fichier `.env` :
 ```env
 ENVIRONMENT='DEVELOPMENT'
 DJANGO_SECRET_KEY='your_secret_key'
-DJANGO_DEBUG='yes'
-DJANGO_TEMPLATE_DEBUG='yes'
+DJANGO_DEBUG='no'
+DJANGO_TEMPLATE_DEBUG='no'
 ```
