@@ -3,8 +3,8 @@
 Ce projet est un serveur Django permettant de faire un Pong sur un navigateur. Voici comment le configurer et l'utiliser.
 
 ## Table des matières
-- [Installation](installation.md)
-- [Configuration](configuration.md)
-- [Démarrage du serveur](demarrage.md)
-- [Tests](tests.md)
-- [FAQ](faq.md)
+- [Installation](Installation)
+- [Configuration](Configuration)
+- [Démarrage du serveur](Demarrage)
+- [Tests](Tests)
+- [FAQ](FAQ)
