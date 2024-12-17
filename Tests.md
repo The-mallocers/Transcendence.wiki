@@ -50,7 +50,7 @@ Le mot de passe pour ce user est: `1234`
 
 Il faut chargé les données du fichier `my_ficture.json` dans la DB temporaire, ca ce fait avec cette commande:
 ```bash
-python manage.py loaddata my_fixture.json 
+pipenv run python manage.py loaddata my_fixture.json 
 ```
 
 Pour lancer le server en mode test:
