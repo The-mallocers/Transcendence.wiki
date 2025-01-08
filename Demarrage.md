@@ -14,7 +14,7 @@ pipenv shell
 
 Ensuite vous pouvez lancer le server grace a cette commande:
 ```bash
-python manage.py runserver_plus
+python manage.py runserver
 ```
 
 ### Port d'exécution
