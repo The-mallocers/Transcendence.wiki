@@ -15,7 +15,7 @@ On peut lancé une version du server en mode test avec une `base de données tem
 
 ## Base de données temporaire
 
-Creation du fichier de base pour la base de données:
+Creation du fichier de base pour la base de données a partir de la base de donné de base:
 ```bash
 python manage.py dumpdata shared.User > my_fixture.json
 ```
