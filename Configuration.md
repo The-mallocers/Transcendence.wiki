@@ -7,6 +7,7 @@ Exemple de contenu pour le fichier `.env` :
 ```env
 ENVIRONMENT='DEVELOPMENT'
 DJANGO_SECRET_KEY='your_secret_key'
-DJANGO_DEBUG='no'
-DJANGO_TEMPLATE_DEBUG='no'
+DJANGO_EXPIRATION_ACCESS_TOKEN='expiration_access_token_time' #time in minute
+DJANGO_EXPIRATION_REFRESH_TOKEN='expiration_refresh_token_time' #time in days
+DJANGO_DEBUG='True'
 ```
