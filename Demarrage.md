@@ -7,13 +7,18 @@ docker-compose up
 ```
 
 ### Sans Docker (via pipenv)
-Pour démarrer le serveur Django localement :
+Premierement il faut lancer pipenv:
 ```bash
-pipenv run python manage.py runserver
+pipenv shell
+```
+
+Ensuite vous pouvez lancer le server grace a cette commande:
+```bash
+python manage.py runserver
 ```
 
 ### Port d'exécution
 Le serveur Django s'exécute par défaut sur le port 8000. Pour changer de port, utilise la commande suivante :
 ```bash
-pipenv run python manage.py runserver 8080
+python manage.py runserver <PORT>
 ```
