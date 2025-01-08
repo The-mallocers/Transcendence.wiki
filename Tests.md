@@ -50,12 +50,12 @@ Le mot de passe pour ce user est: `1234`
 
 Il faut chargé les données du fichier `my_ficture.json` dans la DB temporaire, ca ce fait avec cette commande:
 ```bash
-pipenv run python manage.py loaddata my_fixture.json 
+python manage.py loaddata my_fixture.json 
 ```
 
 Pour lancer le server en mode test:
 ```bash
-pipenv run python manage.py testserver --noinput my_fixture.json
+python manage.py testserver --noinput my_fixture.json
 ```
 
 A chaque fois que le server est lancer en mode test, l'ancienne base de données est supprimer, pour garder les données il faut les mettre dans le fichier `my_fixture.json`
