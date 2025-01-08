@@ -1,13 +1,13 @@
 # Transcendence Wiki
 
 ## Navigation
-- [Page d'Accueil](Home.md)
-- [Installation](installation.md)
-- [Configuration](configuration.md)
-- [Démarrer le Serveur](demarrage.md)
-- [Tests](tests.md)
-- [FAQ](faq.md)
-- [Contribuer](contribuer.md)
+- [Page d'Accueil](Home)
+- [Installation](installation)
+- [Configuration](configuration)
+- [Démarrer le Serveur](demarrage)
+- [Tests](tests)
+- [FAQ](faq)
+- [Contribuer](contribuer)
 
 ---
 
