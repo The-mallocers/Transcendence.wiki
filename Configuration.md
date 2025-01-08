@@ -11,3 +11,10 @@ DJANGO_EXPIRATION_ACCESS_TOKEN='expiration_access_token_time' #time in minute
 DJANGO_EXPIRATION_REFRESH_TOKEN='expiration_refresh_token_time' #time in days
 DJANGO_DEBUG='True'
 ```
+
+### Migration
+Pour commencer, il faut installer les migrations qui sont deja presentent pour lancer le server. Ca permettrera d'utiliser les mise a jour sur les database
+Voici la commande:
+```bash
+python migrate
+```
