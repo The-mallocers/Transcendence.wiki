@@ -16,5 +16,5 @@ DJANGO_DEBUG='True'
 Pour commencer, il faut installer les migrations qui sont deja presentent pour lancer le server. Ca permettrera d'utiliser les mise a jour sur les database
 Voici la commande:
 ```bash
-python migrate
+pipenv run python migrate
 ```
