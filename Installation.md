@@ -24,3 +24,7 @@
    ```bash
    pipenv install
    ```
+3. **Installer le package dev**
+   ```bash
+   pipenv install --dev
+   ```
