@@ -10,6 +10,19 @@ DJANGO_SECRET_KEY='your_secret_key'
 DJANGO_EXPIRATION_ACCESS_TOKEN='expiration_access_token_time' #time in minute
 DJANGO_EXPIRATION_REFRESH_TOKEN='expiration_refresh_token_time' #time in days
 DJANGO_DEBUG='True'
+
+ENVIRONMENT='DEVELOPMENT'
+
+#Django settings
+DJANGO_SECRET_KEY='your_secret_key'
+DJANGO_EXPIRATION_ACCESS_TOKEN='30' #time in minute
+DJANGO_EXPIRATION_REFRESH_TOKEN='30' #time in days
+DJANGO_DEBUG='True'
+
+#Profile model settings
+USERNAME_LENGHT='15'
+FIRSTNAME_LENGHT='15'
+LASTNAME_LENGHT='20'
 ```
 
 ### Migration
