@@ -6,18 +6,18 @@ Crée un fichier `.env` dans la racine du projet pour configurer les variables d
 Exemple de contenu pour le fichier `.env` :
 ```env
 ENVIRONMENT='DEVELOPMENT'
-DJANGO_SECRET_KEY='your_secret_key'
-DJANGO_EXPIRATION_ACCESS_TOKEN='expiration_access_token_time' #time in minute
-DJANGO_EXPIRATION_REFRESH_TOKEN='expiration_refresh_token_time' #time in days
-DJANGO_DEBUG='True'
-
-ENVIRONMENT='DEVELOPMENT'
 
 #Django settings
 DJANGO_SECRET_KEY='your_secret_key'
-DJANGO_EXPIRATION_ACCESS_TOKEN='30' #time in minute
-DJANGO_EXPIRATION_REFRESH_TOKEN='30' #time in days
 DJANGO_DEBUG='True'
+
+#JWT Settings
+JWT_SECRET_KEY='your_secret_key'
+JWT_EXP_ACCESS_TOKEN='10' #time in minute
+JWT_EXP_REFRSH_TOKEN='30' #time in days
+
+#2FA Settings
+SECRET_FA_KEY='your_secret_key'
 
 #Profile model settings
 USERNAME_LENGHT='15'
