@@ -18,7 +18,7 @@ python manage.py runserver
 ```
 Si vous voulez tester le pong ou utiliser les web sockets, lancer le serveur avec daphne:
 ```bash
-daphne Transcendence.asgi:application
+daphne config.asgi:application
 ```
 
 ### Port d'exécution
