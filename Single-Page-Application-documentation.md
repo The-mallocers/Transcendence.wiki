@@ -27,7 +27,7 @@ In apps/pages/urls add your new page :
  
 ![image](https://github.com/user-attachments/assets/f27abb7e-ebb5-417a-a9af-eaaac3f5688e)
 
-Basic Django 101, make a new app in the command line, then move the created folder into the apps folder :  
+Basic Django 101, make a new app in the command line, then move the created folder into the apps folder (and dont forget to add it in the list of installed apps in config.py) :  
 
 ![image](https://github.com/user-attachments/assets/04a51ddc-f9f9-467e-86e7-81a6b384ec7d)
 
@@ -45,6 +45,37 @@ The reason this work is because spa.js will look for the "html" member of the re
 
 And some indirections later, this html replaces the previous content of the "app" div :  
 ![image](https://github.com/user-attachments/assets/b4d98853-959f-4451-88d4-e35626cd46da)
+
+Now what if you want to have a script that will get you to a new page ? how do you even do that ?
+Thankfully, this is actually the easiest thing to do with our current implementation : 
+
+Just import the navigateTo function in your javascript (you'll have to figure out the path, maybe we could do something about that) :  
+
+![image](https://github.com/user-attachments/assets/fd03b583-9eda-4b43-9e87-5f52a37d7ec3)
+
+Then whenever you want to change the page depending on some behavior (here, moving back to the index after loggin in), just call it with
+the url you want ! :  
+
+![image](https://github.com/user-attachments/assets/160a1631-f77b-4c97-b8a6-0dec3e725a8e)
+
+# Help !! My button in my new page doesn't work
+
+When you inject html rather than do a full reloads, a lot of things do not work as intended, scripts are one of them.
+I had a "reloadScripts" function in spa.js, its still there, but it didn't always work, I've opted for a radical solution that you need to be aware of if you're ever gonna use event listener in your scripts.
+
+![image](https://github.com/user-attachments/assets/da3cec19-e78a-4869-aa66-340dd493a1aa)
+
+All event listeners are in spa.js and it will listen to clicks, then it will check the name of whatever it clicked on before calling a function it previously imported.  
+
+![image](https://github.com/user-attachments/assets/688d3974-eb1a-406e-b73c-d291c8b1c088)
+
+So you'll have to make your own function to call and add the event listener logic here. There might be a better solution, I did not find it.
+
+
+# What about when the backend wants to render, like for redirections
+
+in our backend we used a lot of Django functions (wip)
+
 
 
 
