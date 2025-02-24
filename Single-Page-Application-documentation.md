@@ -14,3 +14,15 @@ I will speak copy pasting the entire code here, you can go checkout the implemen
 
 (as of right now, 24 february, the routing table just adds "pages" in front of the url, but that might get more complex in the future)
 
+# How to add a new page
+
+Adding a new page is not an easy process and implies changes to both the javascript and the python backend.
+
+First, add you new url to the list of routes in spa.js : 
+
+![image](https://github.com/user-attachments/assets/b68537a8-b106-4bee-bf79-61ff60727a3f)
+
+When the user will type your url, it will now properly try to fetch pages/newpage, but we need to add what to do in our python backend.
+In apps/pages/urls add your new page : 
+ 
+![image](https://github.com/user-attachments/assets/f27abb7e-ebb5-417a-a9af-eaaac3f5688e)
