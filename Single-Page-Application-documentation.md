@@ -26,3 +26,25 @@ When the user will type your url, it will now properly try to fetch pages/newpag
 In apps/pages/urls add your new page : 
  
 ![image](https://github.com/user-attachments/assets/f27abb7e-ebb5-417a-a9af-eaaac3f5688e)
+
+Basic Django 101, make a new app in the command line, then move the created folder into the apps folder :  
+
+![image](https://github.com/user-attachments/assets/04a51ddc-f9f9-467e-86e7-81a6b384ec7d)
+
+Create an urls.py and add a link to the url you want to the view : 
+
+![image](https://github.com/user-attachments/assets/27f31b52-4bde-46c8-bd7d-fc1f23c79987)
+
+Now in the view, this is where its different from before, instead of just calling "render" to render the page, we will return a json with the html we want and its metadata (right now its just the crsf token, but theres probably gonna be more in the future) : 
+
+![image](https://github.com/user-attachments/assets/3a83a0b7-f91c-4e4b-85a6-2ae2b258e874)
+
+The reason this work is because spa.js will look for the "html" member of the response and return it : 
+
+![image](https://github.com/user-attachments/assets/3a28bccd-52db-43b0-8b67-d8adce8e8700)
+
+And some indirections later, this html replaces the previous content of the "app" div :  
+![image](https://github.com/user-attachments/assets/b4d98853-959f-4451-88d4-e35626cd46da)
+
+
+
