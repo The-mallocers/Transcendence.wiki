@@ -74,7 +74,13 @@ So you'll have to make your own function to call and add the event listener logi
 
 # What about when the backend wants to render, like for redirections
 
-in our backend we used a lot of Django functions (wip)
+in our backend we used a lot of Django functions that directly render to the page in some situations, such as redirect.
+We have then changed the code so that if thats the case (such as the middleware checking the login status), we instead use the JsonResponse function : 
+
+![image](https://github.com/user-attachments/assets/d8585d79-d814-4cdc-8056-b9d1f046c28c)
+
+Right now the spa code just assumes a non ok response is a redirection, but that will be changed in the future as we can easily build our own response logic.
+
 
 
 
